@@ -1,16 +1,27 @@
-## Hi there 👋
+**Adil Ahamad**
 
-<!--
-**Adil917-DA/Adil917-DA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
-Here are some ideas to get you started:
+Turning raw data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About Me**
+
+- Aspiring Data Analyst with 9 years of professional quality auditing experience.
+- Learning and applying SQL, Power BI, Excel and Python.
+- Interested in business intelligence, data visualization and data-driven decision-making.
+
+**Technical Skills**
+- SQL: PostgreSQL, Joins, CTEs, Subqueries, Window Functions
+- Power BI: Power Query, DAX, Dashboards
+- Excel: PivotTables, XLOOKUP, Power Query, Charts
+- Python: Pandas, NumPy, Matplotlib
+
+**Featured Projects**
+1. University Course Management System – PostgreSQL
+2. Retail Sales & Customer Analytics – PostgreSQL
+
+**Connect With Me**
+
+LinkedIn URL: https://www.linkedin.com/in/adil-ahamad-3a031480?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+Email: aaadil917@gmail.com
