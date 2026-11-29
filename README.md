@@ -6,9 +6,20 @@ Turning raw data into meaningful business insights.
 
 **About Me**
 
-- Aspiring Data Analyst with 9 years of professional quality auditing experience.
-- Learning and applying SQL, Power BI, Excel and Python.
-- Interested in business intelligence, data visualization and data-driven decision-making.
+## 👨‍💻 About Me
+
+I am an aspiring Data Analyst with 9 years of professional experience in Quality Assurance and Internal Auditing.
+
+My professional background has helped me develop strong analytical thinking, attention to detail, problem-solving and process evaluation skills.
+
+Currently, I am expanding my expertise in Data Analytics through practical projects using:
+
+- SQL (PostgreSQL)
+- Microsoft Power BI
+- Microsoft Excel
+- Python
+
+I enjoy transforming raw data into meaningful insights that support business decisions and improve organizational performance.
 
 **Technical Skills**
 - SQL: PostgreSQL, Joins, CTEs, Subqueries, Window Functions
