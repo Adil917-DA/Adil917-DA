@@ -57,12 +57,7 @@ Currently, I am building my expertise in Data Analytics through practical projec
 
 ---
 
-## 📚 Currently Learning
 
-- Advanced SQL and Database Management
-- Power BI and DAX
-- Advanced Excel and Data Visualization
-- Python for Data Analysis
 
 ---
 
