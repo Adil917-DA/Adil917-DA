@@ -85,6 +85,7 @@ Key areas of experience:
 
 - 💻 GitHub: [Adil917-DA](https://github.com/Adil917-DA)
 - 💼 LinkedIn: https://www.linkedin.com/in/adil-ahamad-3a031480?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📩 E-mail: aaadil917@gmail.com
 
 ---
 
