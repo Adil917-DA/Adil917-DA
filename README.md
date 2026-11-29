@@ -14,7 +14,7 @@ Currently, I am building my expertise in Data Analytics through practical projec
 
 - 📊 Interested in Data Analytics, Business Intelligence and Data Visualization.
 - 💼 9 years of professional experience in Quality Assurance and Internal Auditing.
-- 🌱 Currently developing practical skills in SQL, Power BI, Excel and Python.
+- 🌱 Currently Practical skills in SQL, Power BI, Excel and Python.
 - 🔍 Enjoy exploring datasets, identifying trends and solving business problems.
 - 🎯 Career goal: To build a career as a Data Analyst.
 
