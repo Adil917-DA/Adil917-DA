@@ -1,10 +1,10 @@
-**Adil Ahamad**
+## Adil Ahamad
 
 Aspiring Data Analyst | SQL | Power BI | Excel | Python
 
 Turning raw data into meaningful business insights.
 
-**About Me**
+
 
 ## 👨‍💻 About Me
 
@@ -21,13 +21,13 @@ Currently, I am expanding my expertise in Data Analytics through practical proje
 
 I enjoy transforming raw data into meaningful insights that support business decisions and improve organizational performance.
 
-**Technical Skills**
+## Technical Skills
 - SQL: PostgreSQL, Joins, CTEs, Subqueries, Window Functions
 - Power BI: Power Query, DAX, Dashboards
 - Excel: PivotTables, XLOOKUP, Power Query, Charts
 - Python: Pandas, NumPy, Matplotlib
 
-**Featured Projects**
+## Featured Projects
 1. University Course Management System – PostgreSQL
 2. Retail Sales & Customer Analytics – PostgreSQL
 
