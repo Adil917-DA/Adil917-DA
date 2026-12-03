@@ -59,8 +59,6 @@ Currently, I am building my expertise in Data Analytics through practical projec
 
 
 
----
-
 ## 💼 Professional Background
 
 **Quality Assurance & Internal Auditing**
